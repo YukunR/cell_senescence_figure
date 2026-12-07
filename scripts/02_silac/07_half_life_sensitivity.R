@@ -22,7 +22,7 @@ finite_intervals <- is.finite(half$p) & is.finite(half$Log2FC) &
   y$Half_CI_low > 0 & s$Half_CI_low > 0
 stopifnot(identical(half$Ratio_eligible, finite_intervals))
 
-revision <- file.path(workspace, "revision")
+revision <- file.path(workspace, "scripts")
 a <- read_table(file.path(revision, "01_temporal_abundance/analysis/LO2_24h_0h_plot_calls.tsv"))
 a <- subset(a, is.finite(log2FC) & is.finite(p))
 tpp <- read_table(file.path(revision, "03_tpp/analysis/final_protein_calls.tsv"))

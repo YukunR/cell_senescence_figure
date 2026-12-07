@@ -11,7 +11,7 @@ script_path <- function() {
 
 analysis_dir <- dirname(script_path())
 workspace <- normalizePath(file.path(analysis_dir, "..", ".."), winslash = "/")
-source(file.path(workspace, "revision", "input_paths.R"), local = TRUE)
+source(file.path(workspace, "scripts", "input_paths.R"), local = TRUE)
 original_data <- file.path(input_root, "code", "CellSenescenceCodeAll", "cellSenescence", "data")
 results_dir <- file.path(analysis_dir, "analysis")
 panel_dir <- file.path(analysis_dir, "panels")

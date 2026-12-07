@@ -1,4 +1,4 @@
-analysis_dir <- file.path(workspace, "revision", "01_temporal_abundance")
+analysis_dir <- file.path(workspace, "scripts", "01_temporal_abundance")
 hours <- c(0, 3, 6, 9, 12, 24)
 source(file.path(analysis_dir, "draw_panel.R"))
 tpp_colors <- c(SEN = "#9400D3", YOU = "#EDD000", Null = "#777777")

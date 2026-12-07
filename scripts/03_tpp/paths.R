@@ -7,8 +7,8 @@ tpp_script_path <- function() {
 
 tpp_dir <- dirname(tpp_script_path())
 workspace <- normalizePath(file.path(tpp_dir, "..", ".."), winslash = "/")
-source(file.path(workspace, "revision", "input_paths.R"), local = TRUE)
-source(file.path(workspace, "revision", "curve_significance.R"))
+source(file.path(workspace, "scripts", "input_paths.R"), local = TRUE)
+source(file.path(workspace, "scripts", "curve_significance.R"))
 original_tpp <- file.path(input_root, "code", "CellSenescenceCodeAll", "CellSenescenceTPP")
 input_dir <- file.path(original_tpp, "data")
 results_dir <- file.path(tpp_dir, "analysis")

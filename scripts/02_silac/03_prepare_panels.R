@@ -3,7 +3,7 @@ source(file.path(dirname(normalizePath(sub("^--file=", "",
 source(file.path(silac_dir, "kinetics.R"))
 source(file.path(silac_dir, "curves.R"))
 source(file.path(silac_dir, "fig5_labels.R"))
-source(file.path(workspace, "revision", "01_temporal_abundance", "enrichment.R"))
+source(file.path(workspace, "scripts", "01_temporal_abundance", "enrichment.R"))
 suppressPackageStartupMessages(library(dplyr))
 run <- readRDS(file.path(results_dir, "silac_models.rds"))
 inputs <- run$inputs

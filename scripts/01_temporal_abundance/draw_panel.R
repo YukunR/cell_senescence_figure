@@ -324,7 +324,7 @@ time_dot_panel <- function(d, s) {
   layout
 }
 
-source(file.path(workspace, "revision", "01_temporal_abundance", "cluster_panels.R"))
+source(file.path(workspace, "scripts", "01_temporal_abundance", "cluster_panels.R"))
 
 qc_colors <- function(spec) {
   if (spec$Reference == "S2") setNames(c("#FFF59D", "#BEFF85", "#FFBB80", "#FA7979", "#6879FF", "#9000CC"),
@@ -515,7 +515,7 @@ path_density_panel <- function(d, s) {
       plot.title = element_text(hjust = .5, face = "bold", size = title_font))
 }
 
-source(file.path(workspace, "revision", "01_temporal_abundance", "fig4d_layout.R"))
+source(file.path(workspace, "scripts", "01_temporal_abundance", "fig4d_layout.R"))
 
 source(file.path(analysis_dir, "fig1c_layout.R"))
 

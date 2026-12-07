@@ -1,5 +1,5 @@
 fig8f_web_file <- function(name) {
-  file.path(input_root, "revision", "04_integration", "fig8_combined", "Fig8F_STRING", "downloads", name)
+  file.path(string_input_dir, "fig8_combined", "Fig8F_STRING", "downloads", name)
 }
 
 fig8f_web_svg <- function() {
@@ -11,7 +11,7 @@ fig8f_svg_nodes <- function(svg) {
 }
 
 read_fig8f_web_data <- function() {
-  mapping_file <- file.path(input_root, "revision", "04_integration", "analysis", "Fig8F_STRING_nodes.tsv")
+  mapping_file <- file.path(string_input_dir, "analysis", "Fig8F_STRING_nodes.tsv")
   nodes <- read.delim(mapping_file, quote = "", check.names = FALSE)
   web_edges <- read.delim(fig8f_web_file("string_interactions_short_12_nodes.tsv"),
                           quote = "", check.names = FALSE)

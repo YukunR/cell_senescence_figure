@@ -102,7 +102,7 @@ low <- filter(raw_profiles, Temp == min(temperatures)) |>
   mutate(Baseline_log2_ratio = SEN - YOU) |>
   select(Accession, Replicate, Baseline_log2_ratio) |>
   pivot_wider(names_from = Replicate, values_from = Baseline_log2_ratio, names_prefix = "Baseline_Rep")
-abundance <- read.delim(file.path(workspace, "revision", "01_temporal_abundance",
+abundance <- read.delim(file.path(workspace, "scripts", "01_temporal_abundance",
   "analysis", "LO2_24h_0h_plot_calls.tsv"))
 abundance <- transmute(abundance, Accession, DIA_log2FC = log2FC)
 baseline <- left_join(low, select(result, Accession, Delta_Tm, Tm_eligible), by = "Accession") |>

@@ -17,7 +17,7 @@ def main():
     root = Path(__file__).resolve().parent
     analysis = root / "analysis"
     input_root = Path(os.environ.get("SENESCENCE_INPUT_ROOT", root.parents[1]))
-    archived = input_root / "revision" / "04_integration"
+    archived = Path(os.environ.get("SENESCENCE_STRING_INPUT_DIR", input_root / "string"))
     api_files = archived / "fig10_combined" / "STRING_v12.5"
     version, = read_tsv(api_files / "version.tsv")
     if version["string_version"] != "12.5":

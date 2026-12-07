@@ -8,7 +8,7 @@ integration_script_path <- function() {
 integration_dir <- dirname(integration_script_path())
 revision <- dirname(integration_dir)
 workspace <- dirname(revision)
-source(file.path(workspace, "revision", "input_paths.R"), local = TRUE)
+source(file.path(workspace, "scripts", "input_paths.R"), local = TRUE)
 results_dir <- file.path(integration_dir, "analysis")
 panel_dir <- file.path(integration_dir, "panels")
 figure_dir <- file.path(integration_dir, "pdf")

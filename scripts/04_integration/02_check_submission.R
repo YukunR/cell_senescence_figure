@@ -2,7 +2,7 @@ entry <- sub("^--file=", "", grep("^--file=", commandArgs(FALSE), value = TRUE)[
 output <- file.path(dirname(normalizePath(entry, winslash = "/")), "analysis")
 revision <- dirname(dirname(output))
 workspace <- dirname(revision)
-source(file.path(workspace, "revision", "input_paths.R"), local = TRUE)
+source(file.path(workspace, "scripts", "input_paths.R"), local = TRUE)
 archive <- file.path(input_root, "code", "CellSenescenceCodeAll")
 dir.create(output, showWarnings = FALSE)
 write_result <- function(tab, name) {
@@ -81,7 +81,7 @@ rank_hits <- function(tab, fraction, round_up = TRUE) {
   }), use.names = FALSE)
 }
 
-original_silac <- file.path(archive, "CellSenescenceSilacNew", "res", "FIG3", "v")
+original_silac <- submitted_silac_dir
 original_speed <- lapply(file.path(original_silac, c("gene_data_sign_syn.csv", "gene_data_sign_deg.csv")), read.csv)
 speed <- lapply(original_speed, function(x) data.frame(Accession = x$Accession, Group = x$Group, Effect = x$log2FC))
 old_half <- data.frame(Accession = h$Accession, Group = h$Group, Effect = h$log2FC)

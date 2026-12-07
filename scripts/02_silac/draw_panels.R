@@ -1,5 +1,5 @@
 hours <- c(0, 3, 6, 9, 12, 24)
-analysis_dir <- file.path(workspace, "revision", "01_temporal_abundance")
+analysis_dir <- file.path(workspace, "scripts", "01_temporal_abundance")
 source(file.path(analysis_dir, "draw_panel.R"))
 fill_state <- c(Y = "#FFF39A", S = "#AE38DB")
 color_state <- c(Y = "#EDCF00", S = "#9500D3")

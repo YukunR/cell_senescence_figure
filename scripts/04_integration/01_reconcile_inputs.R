@@ -2,7 +2,7 @@ entry <- sub("^--file=", "", grep("^--file=", commandArgs(FALSE), value = TRUE)[
 output <- file.path(dirname(normalizePath(entry, winslash = "/")), "analysis")
 revision <- dirname(dirname(output))
 workspace <- dirname(revision)
-source(file.path(workspace, "revision", "input_paths.R"), local = TRUE)
+source(file.path(workspace, "scripts", "input_paths.R"), local = TRUE)
 dir.create(output, showWarnings = FALSE)
 
 read_result <- function(path) {

@@ -60,7 +60,7 @@ sample_qc <- cbind(samples, Light_observed = colSums(is.finite(light)),
   Complete_loading_factor = stable_loading / mean(stable_loading))
 write_result(sample_qc, "sample_QC.tsv")
 
-count_file <- file.path(input_root, "\u8ba1\u6570-\u86cb\u767d\u91cf-\u5355\u7ec6\u80de\u86cb\u767d\u91cf(1).txt")
+count_file <- silac_calibration_file
 stopifnot(file.exists(count_file))
 growth <- read.delim(count_file, check.names = FALSE)
 growth <- growth[grepl("^[YS](0|24)-[1-3]$", growth[[1]]), 1:3]

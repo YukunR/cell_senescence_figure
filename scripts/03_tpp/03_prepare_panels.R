@@ -1,6 +1,6 @@
 source(file.path(dirname(normalizePath(sub("^--file=", "",
   grep("^--file=", commandArgs(FALSE), value = TRUE)[1]), winslash = "/")), "paths.R"))
-source(file.path(workspace, "revision", "01_temporal_abundance", "enrichment.R"))
+source(file.path(workspace, "scripts", "01_temporal_abundance", "enrichment.R"))
 suppressPackageStartupMessages(library(dplyr))
 suppressPackageStartupMessages(library(tidyr))
 

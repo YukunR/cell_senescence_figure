@@ -10,8 +10,8 @@ silac_script_path <- function() {
 
 silac_dir <- dirname(silac_script_path())
 workspace <- normalizePath(file.path(silac_dir, "..", ".."), winslash = "/")
-source(file.path(workspace, "revision", "input_paths.R"), local = TRUE)
-source(file.path(workspace, "revision", "curve_significance.R"))
+source(file.path(workspace, "scripts", "input_paths.R"), local = TRUE)
+source(file.path(workspace, "scripts", "curve_significance.R"))
 input_dir <- file.path(input_root, "code", "CellSenescenceCodeAll", "CellSenescenceSilacNew", "data")
 results_dir <- file.path(silac_dir, "analysis")
 panel_dir <- file.path(silac_dir, "panels")
